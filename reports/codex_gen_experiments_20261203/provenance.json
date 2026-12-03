@@ -1,0 +1,67 @@
+{
+  "captured_date": "2026-12-03",
+  "base_commit": "d849d59",
+  "path_normalization": "Repository and raw-data paths in JSON are made portable. Metric values are preserved. SVG trailing whitespace and CSV line endings are normalized.",
+  "files": [
+    {
+      "source": "experiments/codex_gen_commit_validation/catalog_audit.json",
+      "shared": "reports/codex_gen_experiments_20261203/catalog_audit.json",
+      "source_sha256": "dc2943842b439fe110085b77cd399d8413184238f0a63093f86aa725372af25e",
+      "shared_sha256": "dc2943842b439fe110085b77cd399d8413184238f0a63093f86aa725372af25e"
+    },
+    {
+      "source": "experiments/codex_gen_commit_validation/query_pilot/evaluation.json",
+      "shared": "reports/codex_gen_experiments_20261203/query_pilot/evaluation.json",
+      "source_sha256": "969cf093fbc7763d09453a8f94d75f08ac3c378fc878898c36ae13a721be7add",
+      "shared_sha256": "6d1202deddaf000f45379ca65730e7071d486e5dbc6a65bbdc548ff8605f365d"
+    },
+    {
+      "source": "experiments/codex_gen_commit_validation/query_pilot_panel.png",
+      "shared": "reports/codex_gen_experiments_20261203/query_pilot/panel.png",
+      "source_sha256": "4065f15dbaf3c23910e8d60cc102750b6d8ab4b23ae63c76de1494641731b63f",
+      "shared_sha256": "4065f15dbaf3c23910e8d60cc102750b6d8ab4b23ae63c76de1494641731b63f"
+    },
+    {
+      "source": "experiments/sid-controlled-20261202-v1/config.json",
+      "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/config.json",
+      "source_sha256": "54df61868590cbb5c05cd5a73c472876e9959e9b8a06cf2d4219bb648366e9ac",
+      "shared_sha256": "6f4018e4b7ac486a3414802caaf1b1695938b08f2744faeefb2c1ee01de578f3"
+    },
+    {
+      "source": "experiments/sid-controlled-20261202-v1/results.json",
+      "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/results.json",
+      "source_sha256": "e880b75b1f79545f9e586af5cf73d152cd57e2463c2e2a758e3e8615c110adaf",
+      "shared_sha256": "e880b75b1f79545f9e586af5cf73d152cd57e2463c2e2a758e3e8615c110adaf"
+    },
+    {
+      "source": "experiments/codex_gen_commit_validation/controlled_summary/summary.json",
+      "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/summary.json",
+      "source_sha256": "385126bed7f63be3e3dc8954959830c969ffd528496c169eeb0fb2fd53ab54a7",
+      "shared_sha256": "385126bed7f63be3e3dc8954959830c969ffd528496c169eeb0fb2fd53ab54a7"
+    },
+    {
+      "source": "experiments/codex_gen_commit_validation/controlled_summary/summary.csv",
+      "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/summary.csv",
+      "source_sha256": "1aeb8db2af5fecf3e415ec0223194a14776687dff4fc9be3be4f7ab51a07b5b5",
+      "shared_sha256": "02f61e3cb9dd00cc22adafff4332b33edfd80d9cb38d8f6502053f1b3d750b0d"
+    },
+    {
+      "source": "experiments/codex_gen_commit_validation/controlled_summary/heldout_prefix.json",
+      "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/heldout_prefix.json",
+      "source_sha256": "f0b7e90f15e4c996c27d23878a74ad3ccea7ec93ec21351a368a7c57482056d7",
+      "shared_sha256": "f0b7e90f15e4c996c27d23878a74ad3ccea7ec93ec21351a368a7c57482056d7"
+    },
+    {
+      "source": "experiments/codex_gen_commit_validation/controlled_summary/comparison.svg",
+      "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/comparison.svg",
+      "source_sha256": "87b7033a26c922e12400edcb71b856568936dfc05a4d8262fcb4e27a53f2b3e9",
+      "shared_sha256": "79bc7a00fa209fc20878d7a18fb9caa981ec9b686361d9c4bbb370f15dde8a91"
+    },
+    {
+      "source": "experiments/codex_gen_commit_validation/controlled_summary/configuration.svg",
+      "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/configuration.svg",
+      "source_sha256": "26c3132e54173542edb3748e9bc73e49305bbd5789f0257cb0e5b1eca5e2ace2",
+      "shared_sha256": "5f5d465343af342a8f06dedbdb3d1dc5593cc2da4bf1a788ef7671c863e86146"
+    }
+  ]
+}

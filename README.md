@@ -255,14 +255,16 @@ python scripts/analysis/12_g186338_eda.py
 - [Semantic ID 실행 및 산출물](docs/semantic_ids/README.md)
 - [평가 메트릭 및 BM25·SASRec·BERT4Rec 실험 계획](docs/EXPERIMENT_PLAN.md)
 
-추천 모델 학습과 추천 성능 비교는 아직 수행하지 않았다.
+영어 선호 질의 6개와 리뷰 세부 평점 대리 정답을 사용한 query pilot,
+동일 Sentence-T5 입력·코드 용량을 사용한 양자화기 비교 실험을 수행했다.
+학습·평가 범위와 재현 명령은 [실험 코드 안내](docs/EXPERIMENTS.md)에 정리했다.
 
 
 ## 폴더 정리 원칙
 
-이번 정리는 파일 이동과 경로 수정에 한정한다. 기존 알고리즘, 모델 설정 및 분할 로직을 유지했다.
+생성·분석·평가 코드는 scripts/ 아래 용도별 폴더에 둔다. 실험 설정과 지표의 출처를 실행 기록에 남긴다.
 `src` 패키지화와 공통 학습 진입점은 baseline 구현 단계에서 진행한다.
-현재 BM25·SASRec·BERT4Rec 모델은 구현되지 않았다.
+BM25 검색과 query pilot 평가를 구현했다. SASRec·BERT4Rec과 신경망 기반 질의→ID 생성 모델은 후속 과제다.
 
 대용량 원본은 이 저장소에 들어 있지 않다. 원본은 `data/raw/`에 배치해야 하며,
 상위 `hotelrec_project/`에 남아 있는 파일은 이번 정리에서 이동하지 않았다.

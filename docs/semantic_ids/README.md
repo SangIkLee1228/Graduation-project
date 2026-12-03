@@ -51,3 +51,5 @@ K-means 방식도 신규 호텔 추론을 위해 코드북 저장을 추가해�
 
 방법 상세: [K-means RQ](rq_kmeans.md), [RQ-VAE](rqvae.md).
 다음 작업: [평가 및 추천 모델 실험 계획](../EXPERIMENT_PLAN.md).
+
+포스터의 TF-IDF 및 t-SNE SVG 재현 방법은 [포스터 분석 그림 재현](poster_figures.md)을 참고한다.

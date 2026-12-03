@@ -16,3 +16,13 @@ dependencies = [
     "torch>=2.0.0",
     "tqdm>=4.65.0",
 ]
+
+[project.optional-dependencies]
+evaluation = [
+    "fastapi>=0.115,<1",
+    "httpx>=0.28,<1",
+    "playwright==1.65.3",
+    "psycopg[binary]>=3.2,<4",
+    "redis>=5.2,<7",
+    "uvicorn[standard]>=0.34,<1",
+]

@@ -1,0 +1,653 @@
+[
+  {
+    "method": "kmeans",
+    "k": 16,
+    "seed": 42,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 324,
+        "largest_group": 39,
+        "pairs": 3699,
+        "cosine": 0.9121114030928607,
+        "shuffled_mean": 0.8885198509769545,
+        "shuffled_95_interval": [
+          0.8875007149891017,
+          0.8897549099885957
+        ],
+        "delta": 0.023591552115906134,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 152,
+        "singleton_groups": 74,
+        "hotels_with_peer": 250,
+        "largest_group": 15,
+        "pairs": 450,
+        "cosine": 0.9239974519967414,
+        "shuffled_mean": 0.888353405267309,
+        "shuffled_95_interval": [
+          0.8849232000765752,
+          0.8920939763706257
+        ],
+        "delta": 0.035644046729432444,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 290,
+        "singleton_groups": 263,
+        "hotels_with_peer": 61,
+        "largest_group": 6,
+        "pairs": 47,
+        "cosine": 0.9389823943642999,
+        "shuffled_mean": 0.8884602202469432,
+        "shuffled_95_interval": [
+          0.8804348229908293,
+          0.8968951668811063
+        ],
+        "delta": 0.05052217411735671,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 16,
+    "seed": 42,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 1,
+        "singleton_groups": 0,
+        "hotels_with_peer": 324,
+        "largest_group": 324,
+        "pairs": 52326,
+        "cosine": 0.8885959891527649,
+        "shuffled_mean": 0.8885959891527649,
+        "shuffled_95_interval": [
+          0.8885959891527649,
+          0.8885959891527649
+        ],
+        "delta": 0.0,
+        "permutation_p": 1.0
+      },
+      {
+        "depth": 2,
+        "groups": 1,
+        "singleton_groups": 0,
+        "hotels_with_peer": 324,
+        "largest_group": 324,
+        "pairs": 52326,
+        "cosine": 0.8885959891527649,
+        "shuffled_mean": 0.8885959891527649,
+        "shuffled_95_interval": [
+          0.8885959891527649,
+          0.8885959891527649
+        ],
+        "delta": 0.0,
+        "permutation_p": 1.0
+      },
+      {
+        "depth": 3,
+        "groups": 1,
+        "singleton_groups": 0,
+        "hotels_with_peer": 324,
+        "largest_group": 324,
+        "pairs": 52326,
+        "cosine": 0.8885959891527649,
+        "shuffled_mean": 0.8885959891527649,
+        "shuffled_95_interval": [
+          0.8885959891527649,
+          0.8885959891527649
+        ],
+        "delta": 0.0,
+        "permutation_p": 1.0
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 16,
+    "seed": 43,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 324,
+        "largest_group": 53,
+        "pairs": 4034,
+        "cosine": 0.9117296801670149,
+        "shuffled_mean": 0.8885335130597263,
+        "shuffled_95_interval": [
+          0.887028107521502,
+          0.8903452325313812
+        ],
+        "delta": 0.023196167107288668,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 165,
+        "singleton_groups": 85,
+        "hotels_with_peer": 239,
+        "largest_group": 9,
+        "pairs": 324,
+        "cosine": 0.9253827118497194,
+        "shuffled_mean": 0.8886493756246717,
+        "shuffled_95_interval": [
+          0.8854307270832747,
+          0.8919205722008748
+        ],
+        "delta": 0.03673333622504771,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 295,
+        "singleton_groups": 270,
+        "hotels_with_peer": 54,
+        "largest_group": 4,
+        "pairs": 34,
+        "cosine": 0.9414871463502917,
+        "shuffled_mean": 0.8886969262876842,
+        "shuffled_95_interval": [
+          0.8803215446908187,
+          0.8971274594792278
+        ],
+        "delta": 0.052790220062607585,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 16,
+    "seed": 43,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 324,
+        "largest_group": 46,
+        "pairs": 3769,
+        "cosine": 0.9090356551518374,
+        "shuffled_mean": 0.8884907180486391,
+        "shuffled_95_interval": [
+          0.8873804109779125,
+          0.8897870796421272
+        ],
+        "delta": 0.02054493710319827,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 164,
+        "singleton_groups": 95,
+        "hotels_with_peer": 229,
+        "largest_group": 9,
+        "pairs": 359,
+        "cosine": 0.9158820748484986,
+        "shuffled_mean": 0.8884920968609221,
+        "shuffled_95_interval": [
+          0.8850636405620848,
+          0.8915801320905724
+        ],
+        "delta": 0.027389977987576475,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 299,
+        "singleton_groups": 278,
+        "hotels_with_peer": 46,
+        "largest_group": 4,
+        "pairs": 30,
+        "cosine": 0.9201745192778106,
+        "shuffled_mean": 0.8884990044286946,
+        "shuffled_95_interval": [
+          0.8783627437959567,
+          0.8974620809100992
+        ],
+        "delta": 0.031675514849116015,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 16,
+    "seed": 44,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 324,
+        "largest_group": 42,
+        "pairs": 3774,
+        "cosine": 0.9113932592907799,
+        "shuffled_mean": 0.8885567198446028,
+        "shuffled_95_interval": [
+          0.887363444144894,
+          0.8899365750645428
+        ],
+        "delta": 0.02283653944617703,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 154,
+        "singleton_groups": 75,
+        "hotels_with_peer": 249,
+        "largest_group": 9,
+        "pairs": 372,
+        "cosine": 0.9245290488519019,
+        "shuffled_mean": 0.8885213863703469,
+        "shuffled_95_interval": [
+          0.8854475103156151,
+          0.8916786748813609
+        ],
+        "delta": 0.03600766248155496,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 291,
+        "singleton_groups": 261,
+        "hotels_with_peer": 63,
+        "largest_group": 3,
+        "pairs": 36,
+        "cosine": 0.9328182944035225,
+        "shuffled_mean": 0.8886653053523935,
+        "shuffled_95_interval": [
+          0.8804797350281117,
+          0.8952711272252057
+        ],
+        "delta": 0.044152989051128966,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 16,
+    "seed": 44,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 324,
+        "largest_group": 50,
+        "pairs": 3945,
+        "cosine": 0.9096195408362245,
+        "shuffled_mean": 0.8884815780531591,
+        "shuffled_95_interval": [
+          0.8872954205098759,
+          0.8899891005972854
+        ],
+        "delta": 0.021137962783065456,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 161,
+        "singleton_groups": 88,
+        "hotels_with_peer": 236,
+        "largest_group": 8,
+        "pairs": 350,
+        "cosine": 0.9121307310760289,
+        "shuffled_mean": 0.8883652990113811,
+        "shuffled_95_interval": [
+          0.8854796936132378,
+          0.8915511684903717
+        ],
+        "delta": 0.023765432064647873,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 292,
+        "singleton_groups": 264,
+        "hotels_with_peer": 60,
+        "largest_group": 3,
+        "pairs": 36,
+        "cosine": 0.9150371587397201,
+        "shuffled_mean": 0.8882158374401686,
+        "shuffled_95_interval": [
+          0.8818628354865483,
+          0.8954051053402277
+        ],
+        "delta": 0.026821321299551504,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 256,
+    "seed": 42,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 117,
+        "singleton_groups": 47,
+        "hotels_with_peer": 277,
+        "largest_group": 17,
+        "pairs": 682,
+        "cosine": 0.9230126013701426,
+        "shuffled_mean": 0.8883675073683389,
+        "shuffled_95_interval": [
+          0.8850542097139913,
+          0.8909994887600362
+        ],
+        "delta": 0.03464509400180371,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 203,
+        "singleton_groups": 142,
+        "hotels_with_peer": 182,
+        "largest_group": 8,
+        "pairs": 230,
+        "cosine": 0.9283711771275149,
+        "shuffled_mean": 0.8884489349079743,
+        "shuffled_95_interval": [
+          0.8850800293831217,
+          0.8917665781875861
+        ],
+        "delta": 0.03992224221954066,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 247,
+        "singleton_groups": 193,
+        "hotels_with_peer": 131,
+        "largest_group": 5,
+        "pairs": 107,
+        "cosine": 0.9319995322800001,
+        "shuffled_mean": 0.8883231610402769,
+        "shuffled_95_interval": [
+          0.8835865672169853,
+          0.8925943283460546
+        ],
+        "delta": 0.04367637123972323,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 256,
+    "seed": 42,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 63,
+        "singleton_groups": 9,
+        "hotels_with_peer": 315,
+        "largest_group": 17,
+        "pairs": 1005,
+        "cosine": 0.9148677403403975,
+        "shuffled_mean": 0.8885361308734613,
+        "shuffled_95_interval": [
+          0.8869080349903237,
+          0.8900815813305631
+        ],
+        "delta": 0.026331609466936245,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 316,
+        "singleton_groups": 309,
+        "hotels_with_peer": 15,
+        "largest_group": 3,
+        "pairs": 9,
+        "cosine": 0.9322543099330416,
+        "shuffled_mean": 0.888646823078204,
+        "shuffled_95_interval": [
+          0.8724847729217666,
+          0.9051456601197226
+        ],
+        "delta": 0.04360748685483762,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 324,
+        "singleton_groups": 324,
+        "hotels_with_peer": 0,
+        "largest_group": 1,
+        "pairs": 0,
+        "cosine": null,
+        "shuffled_mean": null,
+        "shuffled_95_interval": null,
+        "delta": null,
+        "permutation_p": null
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 256,
+    "seed": 43,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 114,
+        "singleton_groups": 47,
+        "hotels_with_peer": 277,
+        "largest_group": 13,
+        "pairs": 676,
+        "cosine": 0.9231657367701629,
+        "shuffled_mean": 0.8884632582594065,
+        "shuffled_95_interval": [
+          0.8862794606411064,
+          0.8904624897997009
+        ],
+        "delta": 0.03470247851075636,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 205,
+        "singleton_groups": 139,
+        "hotels_with_peer": 185,
+        "largest_group": 5,
+        "pairs": 200,
+        "cosine": 0.9261911438253887,
+        "shuffled_mean": 0.8885531730610216,
+        "shuffled_95_interval": [
+          0.8852555530844808,
+          0.8918419524113386
+        ],
+        "delta": 0.037637970764367146,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 254,
+        "singleton_groups": 200,
+        "hotels_with_peer": 124,
+        "largest_group": 4,
+        "pairs": 90,
+        "cosine": 0.9299886907910503,
+        "shuffled_mean": 0.8887309042613037,
+        "shuffled_95_interval": [
+          0.8838359134686576,
+          0.8938974016081518
+        ],
+        "delta": 0.04125778652974654,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 256,
+    "seed": 43,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 70,
+        "singleton_groups": 14,
+        "hotels_with_peer": 310,
+        "largest_group": 14,
+        "pairs": 984,
+        "cosine": 0.9166517489203048,
+        "shuffled_mean": 0.8886660334584853,
+        "shuffled_95_interval": [
+          0.886989144876337,
+          0.8904883706399777
+        ],
+        "delta": 0.027985715461819494,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 311,
+        "singleton_groups": 299,
+        "hotels_with_peer": 25,
+        "largest_group": 3,
+        "pairs": 14,
+        "cosine": 0.9366159282027959,
+        "shuffled_mean": 0.889505966086835,
+        "shuffled_95_interval": [
+          0.8749715370337215,
+          0.9019944181290855
+        ],
+        "delta": 0.04710996211596097,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 324,
+        "singleton_groups": 324,
+        "hotels_with_peer": 0,
+        "largest_group": 1,
+        "pairs": 0,
+        "cosine": null,
+        "shuffled_mean": null,
+        "shuffled_95_interval": null,
+        "delta": null,
+        "permutation_p": null
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 256,
+    "seed": 44,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 113,
+        "singleton_groups": 43,
+        "hotels_with_peer": 281,
+        "largest_group": 20,
+        "pairs": 685,
+        "cosine": 0.922703864597891,
+        "shuffled_mean": 0.8882983495526673,
+        "shuffled_95_interval": [
+          0.885223532331633,
+          0.8911729337626929
+        ],
+        "delta": 0.03440551504522371,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 215,
+        "singleton_groups": 150,
+        "hotels_with_peer": 174,
+        "largest_group": 8,
+        "pairs": 187,
+        "cosine": 0.9271460357557325,
+        "shuffled_mean": 0.8882426614281083,
+        "shuffled_95_interval": [
+          0.8838300703521007,
+          0.8924132518685847
+        ],
+        "delta": 0.03890337432762425,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 255,
+        "singleton_groups": 206,
+        "hotels_with_peer": 118,
+        "largest_group": 5,
+        "pairs": 97,
+        "cosine": 0.9293717961946346,
+        "shuffled_mean": 0.8881513099484399,
+        "shuffled_95_interval": [
+          0.8836178516026395,
+          0.8939098270672621
+        ],
+        "delta": 0.041220486246194676,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 256,
+    "seed": 44,
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 61,
+        "singleton_groups": 5,
+        "hotels_with_peer": 319,
+        "largest_group": 15,
+        "pairs": 1014,
+        "cosine": 0.915149119778085,
+        "shuffled_mean": 0.8885343789941033,
+        "shuffled_95_interval": [
+          0.8868976407049359,
+          0.8900707397152884
+        ],
+        "delta": 0.02661474078398174,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 312,
+        "singleton_groups": 300,
+        "hotels_with_peer": 24,
+        "largest_group": 2,
+        "pairs": 12,
+        "cosine": 0.9338627280147307,
+        "shuffled_mean": 0.8883476556074082,
+        "shuffled_95_interval": [
+          0.8737481264109979,
+          0.8991923573370194
+        ],
+        "delta": 0.04551507240732244,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 324,
+        "singleton_groups": 324,
+        "hotels_with_peer": 0,
+        "largest_group": 1,
+        "pairs": 0,
+        "cosine": null,
+        "shuffled_mean": null,
+        "shuffled_95_interval": null,
+        "delta": null,
+        "permutation_p": null
+      }
+    ]
+  }
+]
