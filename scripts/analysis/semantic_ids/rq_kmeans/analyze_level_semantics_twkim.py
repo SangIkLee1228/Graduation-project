@@ -12,7 +12,6 @@ from pathlib import Path
 from collections import defaultdict
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.manifold import TSNE
-from sentence_transformers import SentenceTransformer
 import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
 import seaborn as sns
@@ -25,7 +24,6 @@ ROOT = Path(__file__).resolve().parents[4]
 SIDS_PATH     = ROOT / "artifacts/semantic_ids/rq_kmeans/hotel_semantic_ids_twkim.json"
 PROFILES_PATH = ROOT / "data/processed/hotel_profiles.json"
 OUT_DIR       = ROOT / "reports/semantic_ids/rq_kmeans"
-OUT_DIR.mkdir(parents=True, exist_ok=True)
 DPI           = 300
 
 STOPWORDS = {
@@ -40,10 +38,10 @@ STOPWORDS = {
 }
 
 
-def load_data():
-    with open(SIDS_PATH, encoding="utf-8") as f:
+def load_data(sids_path=SIDS_PATH, profiles_path=PROFILES_PATH):
+    with open(sids_path, encoding="utf-8") as f:
         sids = json.load(f)
-    with open(PROFILES_PATH, encoding="utf-8") as f:
+    with open(profiles_path, encoding="utf-8") as f:
         profiles = json.load(f)
     rows = []
     for key, v in sids.items():
@@ -94,6 +92,8 @@ def fig_a_rating_per_level(rows):
 
 # ── Fig B: t-SNE with C1 / C2 / C3 coloring ──────────────────────────────────
 def fig_b_tsne_levels(rows):
+    from sentence_transformers import SentenceTransformer
+
     print("  fig_b: embedding...")
     model = SentenceTransformer("all-MiniLM-L6-v2")
     embs  = model.encode([r["profile"] for r in rows],
@@ -128,7 +128,7 @@ def fig_b_tsne_levels(rows):
 
 
 # ── Fig C / D: TF-IDF 키워드 per L1, L2 ──────────────────────────────────────
-def _keyword_figure(rows, level: str, fname: str, title: str):
+def _keyword_figure(rows, level: str, fname: str, title: str, *, output_dir=None):
     """각 클러스터의 특징 키워드를 TF-IDF로 추출해 수평 bar chart로 시각화."""
     cluster_docs = defaultdict(list)
     for r in rows:
@@ -169,12 +169,15 @@ def _keyword_figure(rows, level: str, fname: str, title: str):
 
     fig.suptitle(title, fontsize=12, y=1.01)
     fig.tight_layout()
-    fig.savefig(OUT_DIR / fname, dpi=DPI, bbox_inches="tight")
+    destination = OUT_DIR if output_dir is None else Path(output_dir)
+    destination.mkdir(parents=True, exist_ok=True)
+    fig.savefig(destination / fname, dpi=DPI, bbox_inches="tight")
     plt.close(fig)
     print(f"{fname} saved")
 
 
 if __name__ == "__main__":
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
     rows = load_data()
     print(f"호텔 수: {len(rows)}")
 

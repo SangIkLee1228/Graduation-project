@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-12-02T09:07:13.062343+00:00",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 200,
+  "permutation_seed": 777,
+  "permutations": 200,
+  "train": 1295,
+  "test": 324,
+  "codebook_sizes": [
+    16,
+    256
+  ],
+  "depth": 3,
+  "split_seed": 20261202,
+  "normalization": "train per-feature z-score",
+  "hidden_dims": [
+    512,
+    256,
+    128
+  ],
+  "latent_dim": 32,
+  "batch_size": 64,
+  "lr": 0.001,
+  "beta": 0.25,
+  "kmeans_n_init": 10,
+  "threads": 4,
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "numpy": "2.5.4",
+  "torch": "2.14.1",
+  "sklearn": "1.9.1",
+  "sha256": {
+    "artifacts/semantic_ids/rqvae/hotel_embeddings.npy": "3b59eb4710fcf046d5ae6be22e645c91a89a464505c9288c540b0072adebdcf8",
+    "artifacts/semantic_ids/rqvae/hotel_embedding_ids.json": "98b84dd5f0365020265bab5d0ff69e7ac6f724416b605f16c766addfacbcfe93",
+    "scripts/analysis/semantic_ids/controlled_comparison.py": "4ed43c0731e0414e4cca05e3fe071106866a257148afc82c2c1a80ed38499b78",
+    "scripts/semantic_ids/rqvae/rqvae.py": "183821f852b08e510170a5a7572e143c473617b09f25151925521b1f0d362c26"
+  }
+}

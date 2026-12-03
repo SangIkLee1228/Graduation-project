@@ -1,0 +1,938 @@
+[
+  {
+    "method": "kmeans",
+    "k": 16,
+    "seed": 42,
+    "seconds": 0.38653241700376384,
+    "reload_exact": true,
+    "used_codes": [
+      16,
+      16,
+      16
+    ],
+    "unique_triples": 1104,
+    "all": {
+      "mse": 9.570916154189035e-05,
+      "cosine_loss": 0.037464771419763565,
+      "neighbor_overlap10": 0.21358863495985178
+    },
+    "heldout": {
+      "mse": 0.00010171607573283836,
+      "cosine_loss": 0.03985324129462242,
+      "neighbor_overlap10": 0.204320987654321
+    },
+    "train": {
+      "mse": 9.420626884093508e-05,
+      "cosine_loss": 0.03686719760298729,
+      "neighbor_overlap10": 0.21590733590733593
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 1619,
+        "largest_group": 162,
+        "pairs": 91752,
+        "cosine": 0.9099731900269658,
+        "shuffled_mean": 0.8868169483324175,
+        "shuffled_95_interval": [
+          0.8864183352652557,
+          0.8872311714251883
+        ],
+        "delta": 0.02315624169454822,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 238,
+        "singleton_groups": 32,
+        "hotels_with_peer": 1587,
+        "largest_group": 37,
+        "pairs": 9041,
+        "cosine": 0.9227255660611345,
+        "shuffled_mean": 0.8867600483251704,
+        "shuffled_95_interval": [
+          0.8858290858756656,
+          0.887764743080543
+        ],
+        "delta": 0.035965517735964125,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1104,
+        "singleton_groups": 773,
+        "hotels_with_peer": 846,
+        "largest_group": 13,
+        "pairs": 856,
+        "cosine": 0.9342919562092283,
+        "shuffled_mean": 0.886812569117537,
+        "shuffled_95_interval": [
+          0.8844719551103173,
+          0.8888032683137028
+        ],
+        "delta": 0.047479387091691305,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 16,
+    "seed": 42,
+    "seconds": 7.63469783400069,
+    "reload_exact": true,
+    "used_codes": [
+      1,
+      1,
+      1
+    ],
+    "unique_triples": 1,
+    "all": {
+      "mse": 0.0001472911098971963,
+      "cosine_loss": 0.0582561232149601,
+      "neighbor_overlap10": 0.008523780111179742
+    },
+    "heldout": {
+      "mse": 0.00014518084935843945,
+      "cosine_loss": 0.057393644005060196,
+      "neighbor_overlap10": 0.010185185185185184
+    },
+    "train": {
+      "mse": 0.0001478190824855119,
+      "cosine_loss": 0.05847190320491791,
+      "neighbor_overlap10": 0.008108108108108109
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 1,
+        "singleton_groups": 0,
+        "hotels_with_peer": 1619,
+        "largest_group": 1619,
+        "pairs": 1309771,
+        "cosine": 0.8868284610757959,
+        "shuffled_mean": 0.8868284610757959,
+        "shuffled_95_interval": [
+          0.8868284610757959,
+          0.8868284610757959
+        ],
+        "delta": 0.0,
+        "permutation_p": 1.0
+      },
+      {
+        "depth": 2,
+        "groups": 1,
+        "singleton_groups": 0,
+        "hotels_with_peer": 1619,
+        "largest_group": 1619,
+        "pairs": 1309771,
+        "cosine": 0.8868284610757959,
+        "shuffled_mean": 0.8868284610757959,
+        "shuffled_95_interval": [
+          0.8868284610757959,
+          0.8868284610757959
+        ],
+        "delta": 0.0,
+        "permutation_p": 1.0
+      },
+      {
+        "depth": 3,
+        "groups": 1,
+        "singleton_groups": 0,
+        "hotels_with_peer": 1619,
+        "largest_group": 1619,
+        "pairs": 1309771,
+        "cosine": 0.8868284610757959,
+        "shuffled_mean": 0.8868284610757959,
+        "shuffled_95_interval": [
+          0.8868284610757959,
+          0.8868284610757959
+        ],
+        "delta": 0.0,
+        "permutation_p": 1.0
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 16,
+    "seed": 43,
+    "seconds": 0.36004262501955964,
+    "reload_exact": true,
+    "used_codes": [
+      16,
+      16,
+      16
+    ],
+    "unique_triples": 1123,
+    "all": {
+      "mse": 9.601977944839746e-05,
+      "cosine_loss": 0.037591010332107544,
+      "neighbor_overlap10": 0.21155033971587403
+    },
+    "heldout": {
+      "mse": 0.00010150447633350268,
+      "cosine_loss": 0.03977501392364502,
+      "neighbor_overlap10": 0.20925925925925926
+    },
+    "train": {
+      "mse": 9.464754111832008e-05,
+      "cosine_loss": 0.03704458847641945,
+      "neighbor_overlap10": 0.2121235521235521
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 1619,
+        "largest_group": 240,
+        "pairs": 98031,
+        "cosine": 0.9100845942384631,
+        "shuffled_mean": 0.8868122336725187,
+        "shuffled_95_interval": [
+          0.8862464240864337,
+          0.8873709671483685
+        ],
+        "delta": 0.023272360565944394,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 247,
+        "singleton_groups": 23,
+        "hotels_with_peer": 1596,
+        "largest_group": 34,
+        "pairs": 7445,
+        "cosine": 0.9223704740317007,
+        "shuffled_mean": 0.8868317806163699,
+        "shuffled_95_interval": [
+          0.8859921349922951,
+          0.8877483837476147
+        ],
+        "delta": 0.03553869341533078,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1123,
+        "singleton_groups": 782,
+        "hotels_with_peer": 837,
+        "largest_group": 9,
+        "pairs": 734,
+        "cosine": 0.9357597825361303,
+        "shuffled_mean": 0.8867899200076047,
+        "shuffled_95_interval": [
+          0.884909856952448,
+          0.8887585027844783
+        ],
+        "delta": 0.04896986252852564,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 16,
+    "seed": 43,
+    "seconds": 7.542237500019837,
+    "reload_exact": true,
+    "used_codes": [
+      16,
+      16,
+      16
+    ],
+    "unique_triples": 1149,
+    "all": {
+      "mse": 9.419627167517319e-05,
+      "cosine_loss": 0.03687545284628868,
+      "neighbor_overlap10": 0.2048177887584929
+    },
+    "heldout": {
+      "mse": 0.0001201635313918814,
+      "cosine_loss": 0.04723665863275528,
+      "neighbor_overlap10": 0.13858024691358026
+    },
+    "train": {
+      "mse": 8.769944543018937e-05,
+      "cosine_loss": 0.03428315371274948,
+      "neighbor_overlap10": 0.2213899613899614
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 1619,
+        "largest_group": 181,
+        "pairs": 88093,
+        "cosine": 0.9077012831830535,
+        "shuffled_mean": 0.886822486004381,
+        "shuffled_95_interval": [
+          0.8864462512821956,
+          0.8871494272847065
+        ],
+        "delta": 0.02087879717867258,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 251,
+        "singleton_groups": 9,
+        "hotels_with_peer": 1610,
+        "largest_group": 27,
+        "pairs": 6394,
+        "cosine": 0.9219935827831882,
+        "shuffled_mean": 0.8867907905585573,
+        "shuffled_95_interval": [
+          0.8857852838479722,
+          0.8875270408130337
+        ],
+        "delta": 0.03520279222463096,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1149,
+        "singleton_groups": 816,
+        "hotels_with_peer": 803,
+        "largest_group": 6,
+        "pairs": 660,
+        "cosine": 0.9296601971300746,
+        "shuffled_mean": 0.8868453504483798,
+        "shuffled_95_interval": [
+          0.8851820919194383,
+          0.888656868778111
+        ],
+        "delta": 0.042814846681694885,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 16,
+    "seed": 44,
+    "seconds": 0.3734548329957761,
+    "reload_exact": true,
+    "used_codes": [
+      16,
+      16,
+      16
+    ],
+    "unique_triples": 1103,
+    "all": {
+      "mse": 9.56940493779257e-05,
+      "cosine_loss": 0.03746335953474045,
+      "neighbor_overlap10": 0.21142680667078448
+    },
+    "heldout": {
+      "mse": 0.00010112651943927631,
+      "cosine_loss": 0.039630673825740814,
+      "neighbor_overlap10": 0.20833333333333334
+    },
+    "train": {
+      "mse": 9.433487866772339e-05,
+      "cosine_loss": 0.03692111372947693,
+      "neighbor_overlap10": 0.21220077220077224
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 1619,
+        "largest_group": 180,
+        "pairs": 92458,
+        "cosine": 0.9093505341068133,
+        "shuffled_mean": 0.8868089786317002,
+        "shuffled_95_interval": [
+          0.8863681018314481,
+          0.8872679254480959
+        ],
+        "delta": 0.022541555475113162,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 236,
+        "singleton_groups": 23,
+        "hotels_with_peer": 1596,
+        "largest_group": 28,
+        "pairs": 7903,
+        "cosine": 0.9222715973299224,
+        "shuffled_mean": 0.886770724763197,
+        "shuffled_95_interval": [
+          0.8860297175729439,
+          0.887614651496221
+        ],
+        "delta": 0.035500872566725405,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1103,
+        "singleton_groups": 761,
+        "hotels_with_peer": 858,
+        "largest_group": 7,
+        "pairs": 797,
+        "cosine": 0.9328751534300848,
+        "shuffled_mean": 0.8867630646585934,
+        "shuffled_95_interval": [
+          0.8844456855304037,
+          0.8887964704100035
+        ],
+        "delta": 0.04611208877149131,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 16,
+    "seed": 44,
+    "seconds": 7.707638249994488,
+    "reload_exact": true,
+    "used_codes": [
+      16,
+      16,
+      16
+    ],
+    "unique_triples": 1158,
+    "all": {
+      "mse": 9.517080616205931e-05,
+      "cosine_loss": 0.03725874796509743,
+      "neighbor_overlap10": 0.20160592958616427
+    },
+    "heldout": {
+      "mse": 0.00012130266986787319,
+      "cosine_loss": 0.047675203531980515,
+      "neighbor_overlap10": 0.11944444444444445
+    },
+    "train": {
+      "mse": 8.863279799697921e-05,
+      "cosine_loss": 0.034652628004550934,
+      "neighbor_overlap10": 0.22216216216216214
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 16,
+        "singleton_groups": 0,
+        "hotels_with_peer": 1619,
+        "largest_group": 199,
+        "pairs": 90583,
+        "cosine": 0.9078925372819904,
+        "shuffled_mean": 0.8868256196811296,
+        "shuffled_95_interval": [
+          0.8863975499895438,
+          0.8872552303663334
+        ],
+        "delta": 0.02106691760086077,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 252,
+        "singleton_groups": 6,
+        "hotels_with_peer": 1613,
+        "largest_group": 30,
+        "pairs": 6472,
+        "cosine": 0.9216154363968292,
+        "shuffled_mean": 0.886793741408747,
+        "shuffled_95_interval": [
+          0.8859074594515759,
+          0.8875572012242485
+        ],
+        "delta": 0.034821694988082186,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1158,
+        "singleton_groups": 836,
+        "hotels_with_peer": 783,
+        "largest_group": 8,
+        "pairs": 680,
+        "cosine": 0.9313888285342754,
+        "shuffled_mean": 0.8868174871178841,
+        "shuffled_95_interval": [
+          0.8850057538817424,
+          0.8890201512377429
+        ],
+        "delta": 0.0445713414163913,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 256,
+    "seed": 42,
+    "seconds": 4.596939125010977,
+    "reload_exact": true,
+    "used_codes": [
+      256,
+      256,
+      256
+    ],
+    "unique_triples": 1261,
+    "all": {
+      "mse": 4.735359107144177e-05,
+      "cosine_loss": 0.018439805135130882,
+      "neighbor_overlap10": 0.32445954292773316
+    },
+    "heldout": {
+      "mse": 0.00010677808313630521,
+      "cosine_loss": 0.04173651337623596,
+      "neighbor_overlap10": 0.28055555555555556
+    },
+    "train": {
+      "mse": 3.248599750804715e-05,
+      "cosine_loss": 0.012611130252480507,
+      "neighbor_overlap10": 0.3354440154440154
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 256,
+        "singleton_groups": 49,
+        "hotels_with_peer": 1570,
+        "largest_group": 48,
+        "pairs": 9447,
+        "cosine": 0.9266836029157527,
+        "shuffled_mean": 0.8868048361880827,
+        "shuffled_95_interval": [
+          0.885790566088002,
+          0.8877967659385401
+        ],
+        "delta": 0.03987876672766999,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 883,
+        "singleton_groups": 574,
+        "hotels_with_peer": 1045,
+        "largest_group": 18,
+        "pairs": 1919,
+        "cosine": 0.9355932932869295,
+        "shuffled_mean": 0.8868276141276878,
+        "shuffled_95_interval": [
+          0.8851598306134999,
+          0.8881892075406557
+        ],
+        "delta": 0.04876567915924168,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1261,
+        "singleton_groups": 1055,
+        "hotels_with_peer": 564,
+        "largest_group": 8,
+        "pairs": 636,
+        "cosine": 0.9438355248017775,
+        "shuffled_mean": 0.886776420221241,
+        "shuffled_95_interval": [
+          0.8844626077925751,
+          0.889279373315679
+        ],
+        "delta": 0.057059104580536424,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 256,
+    "seed": 42,
+    "seconds": 7.98174604200176,
+    "reload_exact": true,
+    "used_codes": [
+      64,
+      256,
+      252
+    ],
+    "unique_triples": 1617,
+    "all": {
+      "mse": 7.936017209431157e-05,
+      "cosine_loss": 0.030977126210927963,
+      "neighbor_overlap10": 0.27671402100061765
+    },
+    "heldout": {
+      "mse": 0.00011895920761162415,
+      "cosine_loss": 0.04668908566236496,
+      "neighbor_overlap10": 0.17962962962962964
+    },
+    "train": {
+      "mse": 6.945277709746733e-05,
+      "cosine_loss": 0.02704610303044319,
+      "neighbor_overlap10": 0.301003861003861
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 64,
+        "singleton_groups": 7,
+        "hotels_with_peer": 1612,
+        "largest_group": 57,
+        "pairs": 25335,
+        "cosine": 0.9135109672942897,
+        "shuffled_mean": 0.8867872557942157,
+        "shuffled_95_interval": [
+          0.8863721608181432,
+          0.8872371042121773
+        ],
+        "delta": 0.02672371150007402,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 1433,
+        "singleton_groups": 1274,
+        "hotels_with_peer": 345,
+        "largest_group": 4,
+        "pairs": 218,
+        "cosine": 0.9424532524200538,
+        "shuffled_mean": 0.8867362313109729,
+        "shuffled_95_interval": [
+          0.8838068031554174,
+          0.8896061008957609
+        ],
+        "delta": 0.055717021109080944,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1617,
+        "singleton_groups": 1615,
+        "hotels_with_peer": 4,
+        "largest_group": 2,
+        "pairs": 2,
+        "cosine": 0.9647110218770649,
+        "shuffled_mean": 0.8872354940351648,
+        "shuffled_95_interval": [
+          0.8554776346009391,
+          0.9174560678781518
+        ],
+        "delta": 0.07747552784190015,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 256,
+    "seed": 43,
+    "seconds": 4.761454459017841,
+    "reload_exact": true,
+    "used_codes": [
+      256,
+      256,
+      256
+    ],
+    "unique_triples": 1267,
+    "all": {
+      "mse": 4.7779627493582666e-05,
+      "cosine_loss": 0.01860470324754715,
+      "neighbor_overlap10": 0.3207535515750463
+    },
+    "heldout": {
+      "mse": 0.00010785267659230158,
+      "cosine_loss": 0.04215200990438461,
+      "neighbor_overlap10": 0.26666666666666666
+    },
+    "train": {
+      "mse": 3.274976916145533e-05,
+      "cosine_loss": 0.01271333172917366,
+      "neighbor_overlap10": 0.33428571428571424
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 256,
+        "singleton_groups": 43,
+        "hotels_with_peer": 1576,
+        "largest_group": 39,
+        "pairs": 9218,
+        "cosine": 0.9265098382280944,
+        "shuffled_mean": 0.8867878486594148,
+        "shuffled_95_interval": [
+          0.8857129291047087,
+          0.8878225989158667
+        ],
+        "delta": 0.03972198956867956,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 867,
+        "singleton_groups": 544,
+        "hotels_with_peer": 1075,
+        "largest_group": 16,
+        "pairs": 1885,
+        "cosine": 0.9365912469620227,
+        "shuffled_mean": 0.8867280462992543,
+        "shuffled_95_interval": [
+          0.8850837258783465,
+          0.8882906056968097
+        ],
+        "delta": 0.04986320066276839,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1267,
+        "singleton_groups": 1053,
+        "hotels_with_peer": 566,
+        "largest_group": 8,
+        "pairs": 588,
+        "cosine": 0.9427328236217648,
+        "shuffled_mean": 0.8866362032094511,
+        "shuffled_95_interval": [
+          0.8842868510152821,
+          0.889060944059676
+        ],
+        "delta": 0.05609662041231367,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 256,
+    "seed": 43,
+    "seconds": 8.4009076669754,
+    "reload_exact": true,
+    "used_codes": [
+      74,
+      256,
+      255
+    ],
+    "unique_triples": 1618,
+    "all": {
+      "mse": 7.69999242038466e-05,
+      "cosine_loss": 0.030039023607969284,
+      "neighbor_overlap10": 0.2921556516368129
+    },
+    "heldout": {
+      "mse": 0.00011735380394384265,
+      "cosine_loss": 0.04603820666670799,
+      "neighbor_overlap10": 0.19228395061728396
+    },
+    "train": {
+      "mse": 6.69036598992534e-05,
+      "cosine_loss": 0.026036135852336884,
+      "neighbor_overlap10": 0.31714285714285717
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 74,
+        "singleton_groups": 4,
+        "hotels_with_peer": 1615,
+        "largest_group": 60,
+        "pairs": 22119,
+        "cosine": 0.9165399828845017,
+        "shuffled_mean": 0.8868232717288955,
+        "shuffled_95_interval": [
+          0.8862570759337813,
+          0.8875229656814629
+        ],
+        "delta": 0.029716711155606146,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 1475,
+        "singleton_groups": 1354,
+        "hotels_with_peer": 265,
+        "largest_group": 4,
+        "pairs": 171,
+        "cosine": 0.9437839967980176,
+        "shuffled_mean": 0.8867571990016345,
+        "shuffled_95_interval": [
+          0.8836443036686078,
+          0.8910703043429106
+        ],
+        "delta": 0.05702679779638309,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1618,
+        "singleton_groups": 1617,
+        "hotels_with_peer": 2,
+        "largest_group": 2,
+        "pairs": 1,
+        "cosine": 0.9679974024969624,
+        "shuffled_mean": 0.8856783635280021,
+        "shuffled_95_interval": [
+          0.8437944237894669,
+          0.929599088919133
+        ],
+        "delta": 0.08231903896896031,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "kmeans",
+    "k": 256,
+    "seed": 44,
+    "seconds": 4.7297831250180025,
+    "reload_exact": true,
+    "used_codes": [
+      256,
+      256,
+      256
+    ],
+    "unique_triples": 1289,
+    "all": {
+      "mse": 4.7383316996274516e-05,
+      "cosine_loss": 0.018455086275935173,
+      "neighbor_overlap10": 0.3172328597899938
+    },
+    "heldout": {
+      "mse": 0.0001068543060682714,
+      "cosine_loss": 0.04178100824356079,
+      "neighbor_overlap10": 0.26203703703703707
+    },
+    "train": {
+      "mse": 3.250409281463362e-05,
+      "cosine_loss": 0.012619104236364365,
+      "neighbor_overlap10": 0.3310424710424711
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 256,
+        "singleton_groups": 57,
+        "hotels_with_peer": 1562,
+        "largest_group": 47,
+        "pairs": 9285,
+        "cosine": 0.926463039152032,
+        "shuffled_mean": 0.8867997390594263,
+        "shuffled_95_interval": [
+          0.8856441533365467,
+          0.8879322909594862
+        ],
+        "delta": 0.03966330009260566,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 915,
+        "singleton_groups": 599,
+        "hotels_with_peer": 1020,
+        "largest_group": 15,
+        "pairs": 1699,
+        "cosine": 0.9364080216608898,
+        "shuffled_mean": 0.8867840273210984,
+        "shuffled_95_interval": [
+          0.8851441649491711,
+          0.8887309354966001
+        ],
+        "delta": 0.049623994339791366,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1289,
+        "singleton_groups": 1083,
+        "hotels_with_peer": 536,
+        "largest_group": 7,
+        "pairs": 548,
+        "cosine": 0.9420489101231333,
+        "shuffled_mean": 0.8868951218821287,
+        "shuffled_95_interval": [
+          0.884281986799427,
+          0.8892201425907283
+        ],
+        "delta": 0.05515378824100459,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  },
+  {
+    "method": "rqvae",
+    "k": 256,
+    "seed": 44,
+    "seconds": 8.221857583994279,
+    "reload_exact": true,
+    "used_codes": [
+      62,
+      256,
+      252
+    ],
+    "unique_triples": 1618,
+    "all": {
+      "mse": 7.631397602381185e-05,
+      "cosine_loss": 0.029769878834486008,
+      "neighbor_overlap10": 0.290982087708462
+    },
+    "heldout": {
+      "mse": 0.00011967345926677808,
+      "cosine_loss": 0.04695108160376549,
+      "neighbor_overlap10": 0.19074074074074077
+    },
+    "train": {
+      "mse": 6.546572694787756e-05,
+      "cosine_loss": 0.025471260771155357,
+      "neighbor_overlap10": 0.31606177606177605
+    },
+    "prefix": [
+      {
+        "depth": 1,
+        "groups": 62,
+        "singleton_groups": 3,
+        "hotels_with_peer": 1616,
+        "largest_group": 78,
+        "pairs": 26303,
+        "cosine": 0.9147071368526468,
+        "shuffled_mean": 0.8867996376993901,
+        "shuffled_95_interval": [
+          0.8862534542102353,
+          0.887393900520789
+        ],
+        "delta": 0.027907499153256743,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 2,
+        "groups": 1466,
+        "singleton_groups": 1330,
+        "hotels_with_peer": 289,
+        "largest_group": 4,
+        "pairs": 174,
+        "cosine": 0.9454326754286384,
+        "shuffled_mean": 0.8867819789940015,
+        "shuffled_95_interval": [
+          0.8833858153131182,
+          0.8909209063416754
+        ],
+        "delta": 0.05865069643463694,
+        "permutation_p": 0.004975124378109453
+      },
+      {
+        "depth": 3,
+        "groups": 1618,
+        "singleton_groups": 1617,
+        "hotels_with_peer": 2,
+        "largest_group": 2,
+        "pairs": 1,
+        "cosine": 0.9537013272458807,
+        "shuffled_mean": 0.8859714385729939,
+        "shuffled_95_interval": [
+          0.8414618700766567,
+          0.9273054374971708
+        ],
+        "delta": 0.06772988867288687,
+        "permutation_p": 0.004975124378109453
+      }
+    ]
+  }
+]

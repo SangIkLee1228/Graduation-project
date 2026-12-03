@@ -1,7 +1,9 @@
 # 후속 실험 계획
 
-상태: 두 Semantic ID 생성 파이프라인 통합 완료. 아래 메트릭과 프로토콜은 제안이며,
-baseline 학습, 추천 성능 평가, 최종 방식 선택은 아직 수행하지 않았다.
+현재 영어 질의 6개의 대리 정답 query pilot과 동일 조건 Semantic ID 비교 실험을 수행했다.
+실행 코드는 [실험 코드 안내](EXPERIMENTS.md), 조건과 결과는
+[질의 파일럿](QUERY_PILOT.md) 및 [동일 조건 비교](SEMANTIC_ID_CONTROLLED_EVALUATION.md)를 참고한다.
+아래 항목은 순차 추천 baseline과 후속 평가를 위한 계획이며, 확정된 구현·성과 범위는 위 문서를 따른다.
 
 ## 1. 평가 데이터와 과제 확정
 
