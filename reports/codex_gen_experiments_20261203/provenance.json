@@ -1,7 +1,7 @@
 {
   "captured_date": "2026-12-03",
   "base_commit": "d849d59",
-  "path_normalization": "Repository and raw-data paths in JSON are made portable. Metric values are preserved.",
+  "path_normalization": "Repository and raw-data paths in JSON are made portable. Metric values are preserved. SVG trailing whitespace and CSV line endings are normalized.",
   "files": [
     {
       "source": "experiments/codex_gen_commit_validation/catalog_audit.json",
@@ -43,7 +43,7 @@
       "source": "experiments/codex_gen_commit_validation/controlled_summary/summary.csv",
       "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/summary.csv",
       "source_sha256": "1aeb8db2af5fecf3e415ec0223194a14776687dff4fc9be3be4f7ab51a07b5b5",
-      "shared_sha256": "1aeb8db2af5fecf3e415ec0223194a14776687dff4fc9be3be4f7ab51a07b5b5"
+      "shared_sha256": "02f61e3cb9dd00cc22adafff4332b33edfd80d9cb38d8f6502053f1b3d750b0d"
     },
     {
       "source": "experiments/codex_gen_commit_validation/controlled_summary/heldout_prefix.json",
@@ -55,13 +55,13 @@
       "source": "experiments/codex_gen_commit_validation/controlled_summary/comparison.svg",
       "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/comparison.svg",
       "source_sha256": "87b7033a26c922e12400edcb71b856568936dfc05a4d8262fcb4e27a53f2b3e9",
-      "shared_sha256": "87b7033a26c922e12400edcb71b856568936dfc05a4d8262fcb4e27a53f2b3e9"
+      "shared_sha256": "79bc7a00fa209fc20878d7a18fb9caa981ec9b686361d9c4bbb370f15dde8a91"
     },
     {
       "source": "experiments/codex_gen_commit_validation/controlled_summary/configuration.svg",
       "shared": "reports/codex_gen_experiments_20261203/controlled_comparison/configuration.svg",
       "source_sha256": "26c3132e54173542edb3748e9bc73e49305bbd5789f0257cb0e5b1eca5e2ace2",
-      "shared_sha256": "26c3132e54173542edb3748e9bc73e49305bbd5789f0257cb0e5b1eca5e2ace2"
+      "shared_sha256": "5f5d465343af342a8f06dedbdb3d1dc5593cc2da4bf1a788ef7671c863e86146"
     }
   ]
 }
